@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html, body {
+    overflow-x: hidden;
+    background: linear-gradient(137deg, #252b49 0%, #4794e9 100%);
+}
+
+.container {
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    max-width: 1366px;
+}
+
+@theme {
+    --color-primary: #4691E4;
+    --color-cta: rgba(255, 255, 255, 0.2);
+
+}
